@@ -1121,7 +1121,7 @@ List<Map<String, dynamic>> currencies = [
   {
     "code": "MVR",
     "name": "Maldivian Rufiyaa",
-    "symbol": "/-",
+    "symbol": "Rf",
     "flag": "MV",
     "decimal_digits": 2,
     "number": 462,
@@ -1129,7 +1129,7 @@ List<Map<String, dynamic>> currencies = [
     "thousands_separator": ",",
     "decimal_separator": ".",
     "space_between_amount_and_symbol": false,
-    "symbol_on_left": false,
+    "symbol_on_left": true,
   },
   {
     "code": "MUR",
