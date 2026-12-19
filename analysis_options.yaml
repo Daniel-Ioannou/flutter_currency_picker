@@ -18,5 +18,7 @@ linter:
 analyzer:
   errors:
     missing_required_param: error
+  exclude:
+    - build/**
   language:
     strict-casts: false
