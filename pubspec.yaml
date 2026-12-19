@@ -14,6 +14,7 @@ dependencies:
     sdk: flutter
   collection: ^1.19.1
 
+  material_ui: any
 flutter:
   assets:
     - lib/src/res/
